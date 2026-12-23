@@ -8,3 +8,5 @@ let college = "BCA";
 console.log(name);
 console.log(age);
 console.log(college);
+
+
