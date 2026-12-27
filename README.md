@@ -11,8 +11,8 @@ My goal is to improve my programming skills, understand JavaScript concepts, and
 ### Phase 1: JavaScript Fundamentals
 
 - [x] Introduction to JavaScript
-- [ ] Variables (var, let, const)
-- [ ] Data Types
+- [x] Variables (var, let, const)
+- [x] Data Types
 - [ ] Operators
 - [ ] Conditional Statements
 - [ ] Loops
