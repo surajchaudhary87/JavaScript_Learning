@@ -13,7 +13,7 @@ My goal is to improve my programming skills, understand JavaScript concepts, and
 - [x] Introduction to JavaScript
 - [x] Variables (var, let, const)
 - [x] Data Types
-- [ ] Operators
+- [x] Operators
 - [ ] Conditional Statements
 - [ ] Loops
 - [ ] Functions
